@@ -1,0 +1,146 @@
+1. Check if a number is positive, negative, or zero.
+     def check_number(n):
+    if n > 0:
+        return "Positive"
+    elif n < 0:
+        return "Negative"
+    else:
+        return "Zero"
+
+# Example
+print(check_number(10))
+print(check_number(-5))
+print(check_number(0))
+
+
+2.Check whether a number is even or odd.
+
+ def check_even_odd(n):
+    if n % 2 == 0:
+        return "Even"
+    else:
+        return "Odd"
+
+# Example
+print(check_even_odd(10))
+print(check_even_odd(7))
+
+3.Find the greater of two numbers.
+  def greater(a, b):
+    if a > b:
+        return a
+    elif b > a:
+        return b
+    else:
+        return "Both numbers are equal"
+
+# Example
+print(greater(10, 20))
+print(greater(50, 30))
+print(greater(5, 5))
+
+4.Find the greatest of three numbers.
+  def greatest(a, b, c):
+    if a >= b and a >= c:
+        return a
+    elif b >= a and b >= c:
+        return b
+    else:
+        return c
+
+# Example
+print(greatest(10, 20, 30))
+
+5.Check if a person is eligible to vote (age ≥ 18).
+
+ def check_vote(age):
+    if age >= 18:
+        return "Eligible to vote"
+    else:
+        return "Not eligible to vote"
+
+# Example
+print(check_vote(20))
+print(check_vote(15))
+
+6.Check whether a year is a leap year.
+
+   def leap_year(year):
+    if year % 400 == 0:
+        return "Leap Year"
+    elif year % 100 == 0:
+        return "Not a Leap Year"
+    elif year % 4 == 0:
+        return "Leap Year"
+    else:
+        return "Not a Leap Year"
+
+# Example
+print(leap_year(2024))
+print(leap_year(2023))
+
+7.Check if a character is a vowel or consonant.
+  
+  def check_character(ch):
+    if ch.lower() in "aeiou":
+        return "Vowel"
+    else:
+        return "Consonant"
+
+# Example
+print(check_character("a"))
+print(check_character("b"))
+
+ 8.Check whether a number is divisible by 5 and 11.
+
+  def check_divisible(n):
+    if n % 5 == 0 and n % 11 == 0:
+        return "Divisible by 5 and 11"
+    else:
+        return "Not divisible by 5 and 11"
+
+# Example
+print(check_divisible(55))
+print(check_divisible(20))
+
+9.Check if a number is a multiple of both 3 and 7.
+  def check_multiple(n):
+    if n % 3 == 0 and n % 7 == 0:
+        return "Multiple of both 3 and 7"
+    else:
+        return "Not a multiple of both 3 and 7"
+
+# Example
+print(check_multiple(21))
+print(check_multiple(15))
+
+10.Assign grades based on marks:
+90–100: A
+80–89: B
+70–79: C
+60–69: D
+Below 60: F
+
+
+   def grade(marks):
+    if marks >= 90 and marks <= 100:
+        return "A"
+    elif marks >= 80:
+        return "B"
+    elif marks >= 70:
+        return "C"
+    elif marks >= 60:
+        return "D"
+    elif marks >= 0:
+        return "F"
+    else:
+        return "Invalid Marks"
+
+# Example
+print(grade(95))
+print(grade(85))
+print(grade(75))
+print(grade(65))
+print(grade(40))
+
+11.
